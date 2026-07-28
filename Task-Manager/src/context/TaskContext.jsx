@@ -43,6 +43,7 @@ export function TaskProvider({ children }) {
   // Toggle Status
   const toggleStatus = (id) => {
     setTasks((prevTasks) =>
+      
       prevTasks.map((task) =>
         task.id === id
           ? {
