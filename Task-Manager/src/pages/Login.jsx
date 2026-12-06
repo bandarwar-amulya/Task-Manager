@@ -23,7 +23,7 @@ export default function Login() {
 
   return (
     <div className="login-container">
-      <form className="login-card" onSubmit={handleLogin}>
+      <form className="login-card" onSubmit={handleLogin} autoComplete="off">
         <h2>Task Manager Login</h2>
 
         <input
@@ -31,6 +31,7 @@ export default function Login() {
           placeholder="Enter Username"
           value={username}
           onChange={(e) => setUsername(e.target.value)}
+          autoComplete="off"
         />
 
         <input
@@ -38,6 +39,7 @@ export default function Login() {
           placeholder="Enter Password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
+          autoComplete="new-password"
         />
 
         <button type="submit">Login</button>
